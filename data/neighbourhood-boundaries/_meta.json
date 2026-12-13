@@ -1,0 +1,39 @@
+{
+  "source": "openstreetmap-overpass",
+  "license": "ODbL-1.0",
+  "cities": {
+    "riyadh": {
+      "fetchedAt": "2026-12-13T18:30:09.500Z",
+      "total": 15,
+      "ways": 15,
+      "relations": 0,
+      "stale": false
+    },
+    "jeddah": {
+      "fetchedAt": "2026-12-13T18:30:56.221Z",
+      "total": 0,
+      "ways": 0,
+      "relations": 0,
+      "stale": false
+    },
+    "makkah": {
+      "lastAttemptAt": "2026-12-13T18:31:12.625Z",
+      "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+      "stale": true
+    },
+    "dammam": {
+      "lastAttemptAt": "2026-12-13T18:31:28.252Z",
+      "lastError": "Unexpected token '<', \"<?xml vers\"... is not valid JSON",
+      "stale": true
+    },
+    "khobar": {
+      "fetchedAt": "2026-12-13T18:32:14.177Z",
+      "total": 0,
+      "ways": 0,
+      "relations": 0,
+      "stale": false
+    }
+  },
+  "fetchedAt": "2026-12-13T18:32:14.177Z",
+  "lastAttemptAt": "2026-12-13T18:32:14.178Z"
+}
