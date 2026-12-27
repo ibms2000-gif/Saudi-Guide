@@ -1,0 +1,43 @@
+{
+  "source": "openstreetmap-overpass",
+  "license": "ODbL-1.0",
+  "cities": {
+    "riyadh": {
+      "fetchedAt": "2026-12-27T10:43:57.118Z",
+      "total": 15,
+      "ways": 15,
+      "relations": 0,
+      "stale": false
+    },
+    "jeddah": {
+      "fetchedAt": "2026-12-27T10:44:07.569Z",
+      "total": 0,
+      "ways": 0,
+      "relations": 0,
+      "stale": false
+    },
+    "makkah": {
+      "fetchedAt": "2026-12-27T10:44:17.975Z",
+      "total": 2,
+      "ways": 2,
+      "relations": 0,
+      "stale": false
+    },
+    "dammam": {
+      "fetchedAt": "2026-12-27T10:44:28.429Z",
+      "total": 1,
+      "ways": 1,
+      "relations": 0,
+      "stale": false
+    },
+    "khobar": {
+      "fetchedAt": "2026-12-27T10:44:38.886Z",
+      "total": 0,
+      "ways": 0,
+      "relations": 0,
+      "stale": false
+    }
+  },
+  "fetchedAt": "2026-12-27T10:44:38.886Z",
+  "lastAttemptAt": "2026-12-27T10:44:38.886Z"
+}
